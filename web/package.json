@@ -14,20 +14,20 @@
     "@headlessui/react": "^2.2.10",
     "@heroicons/react": "^2.2.0",
     "clsx": "^2.1.1",
-    "motion": "^14.7.1",
-    "next": "16.4.3",
+    "motion": "^14.14.0",
+    "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@playwright/test": "1.64.1",
+    "@biomejs/biome": "2.6.9",
+    "@playwright/test": "1.65.1",
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^26.6.6",
-    "@types/react": "19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "postcss": "^8.5.32",
-    "tailwindcss": "^4.3.3",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }
 }
