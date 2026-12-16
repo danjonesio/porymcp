@@ -4,6 +4,10 @@ Behaviour changes that affect a running deployment. Newest first.
 
 ## Unreleased
 
+### The Go toolchain moves to 1.26.12 and the build image to Go 1.27.5 (PORM-234)
+
+- **Seven standard-library advisories cleared.** `go.mod` pins `toolchain go1.26.12`, which fixes the six findings `govulncheck` reported against go1.26.10: GO-2026-6859 (an HTTP/1 server crash from a `MaxBytesReader` header race), GO-2026-7037 and GO-2026-7039 (allocations in media type and `mime/multipart` header parsing), GO-2026-7049 (an HTTPS proxy connection pooled under the target's address), GO-2026-7051 (CPU cost of converting a long Unicode hostname) and GO-2026-7052 (CPU cost of many trailers). The `golang:1.27-alpine` build image digest moves from Go 1.27.3 to Go 1.27.5, the release that carries the same fixes and GO-2026-7038 (`encoding/json` building many error values from crafted input, a finding on the 1.27 line only), so the published image is built on a patched compiler.
+
 ### The sign-in and Overview error lines are pink (PORM-225)
 
 - **A refused admin key and a failed Overview load read as errors.** Both
